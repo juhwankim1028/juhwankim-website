@@ -153,10 +153,10 @@
                 <i data-lucide="sparkles" class="w-3.5 h-3.5 md:w-4 md:h-4 animate-pulse text-emerald-300 shrink-0"></i>
                 <span class="text-center sm:text-left">🔬 NEW! 상위 0.1% 과학고 입시 합격 설계도 출시</span>
             </div>
-            <h1 data-aos="fade-up" data-aos-delay="100" class="text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight mb-5 md:mb-8 leading-snug md:leading-tight drop-shadow-lg">
+            <h1 data-aos="fade-up" data-aos-delay="100" class="text-[22px] min-[390px]:text-2xl sm:text-4xl md:text-5xl lg:text-6xl font-black tracking-tight mb-5 md:mb-8 leading-snug md:leading-tight drop-shadow-lg break-keep">
                 <span class="text-blue-400">상위 0.1%</span><br />
                 <span class="bg-clip-text text-transparent bg-gradient-to-r from-blue-400 to-cyan-300">과학고 수학 전교 3등 & KAIST생</span>의<br />
-                수학 & 과학고 입시 로직을 정복하세요
+                수학 & 과학고 입시 로직을<br class="sm:hidden" /> 정복하세요
             </h1>
             
             <!-- 2. 모바일 줄바꿈 수정 적용 (서브타이틀) -->
@@ -165,6 +165,19 @@
                 성적과 생기부는 지능이 아니라<br class="block sm:hidden" />
                 공학적으로 설계된 알고리즘의 결과입니다.
             </p>
+            <!-- J군 합격 사례 (맘○○트 유입, 11-27) -->
+            <div data-aos="fade-up" data-aos-delay="250" class="max-w-2xl mx-auto mb-10 md:mb-12 rounded-2xl border border-white/10 bg-white/[0.04] p-4 md:p-6 text-left grid gap-4 md:grid-cols-2 md:items-center">
+                <div>
+                    <p class="text-[11px] md:text-xs font-bold tracking-wider text-emerald-300">맘○○트에서 소개된 합격 사례</p>
+                    <p class="mt-1.5 text-base md:text-xl font-bold text-white leading-snug break-keep">경기북과학고 합격생 J군,<br />면접 준비를 제가 전담했습니다.</p>
+                    <img src="assets/reviews/case/j_mom2.jpg" alt="J군 어머님 글 첫 줄: 합..격.. 이네요." class="mt-3 h-9 md:h-10 w-auto rounded-lg border border-white/10" />
+                    <p class="mt-3 text-[11px] md:text-xs text-slate-400 leading-relaxed">J군 어머님이 직접 올리신 글입니다. 이름은 가렸습니다.</p>
+                    <a href="#no-class" class="mt-1.5 inline-block text-xs md:text-sm font-semibold text-blue-300 hover:text-blue-200">수업을 못 들으신다면 ↓</a>
+                </div>
+                <button type="button" onclick="openLightbox(this.firstElementChild)" class="block w-full overflow-hidden rounded-xl cursor-zoom-in focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-blue-400" aria-label="J군 어머님 글 원본 크게 보기">
+                    <img src="assets/reviews/case/j_mom1.jpg" alt="J군 어머님이 면접 준비를 전담한 주환쌤을 태그해 감사를 전한 글, 이름은 가림" class="w-full h-auto rounded-xl border border-white/10" />
+                </button>
+            </div>
             <!-- 가치 입증(Value Proposition) 카드 -->
             <div data-aos="zoom-in" data-aos-delay="300" class="max-w-2xl mx-auto mb-10 md:mb-12 glass-card p-6 md:p-8 rounded-3xl relative overflow-hidden border border-slate-700/50 hover:border-blue-500/50 transition-colors duration-500 shadow-2xl">
                 <div class="absolute -top-20 -right-20 w-40 h-40 bg-blue-600/20 rounded-full blur-3xl"></div>
@@ -327,6 +340,38 @@
             <div>
                 <p class="text-2xl md:text-3xl font-black text-ivory">초등~고3</p>
                 <p class="mt-1 text-[11px] md:text-xs text-slate-400">대면 · 온라인</p>
+            </div>
+        </div>
+    </section>
+    <!-- 수업 못 듣는 분들께 (11-27) -->
+    <section id="no-class" class="scroll-mt-24 py-14 md:py-20 px-5 md:px-6 bg-white border-b border-slate-200">
+        <div class="max-w-3xl mx-auto">
+            <div class="text-center mb-8 md:mb-10" data-aos="fade-up">
+                <h2 class="text-2xl sm:text-3xl md:text-4xl font-bold text-slate-900 leading-snug break-keep">수업 못 듣는 분들께</h2>
+                <p class="mt-4 text-sm md:text-base text-slate-500 leading-relaxed break-keep [text-wrap:balance]">수업 문의를 주셨는데 자리가 없어 모시지 못한 분들이 계십니다.<br class="hidden sm:block" /> 그래서 수업에서 쓰는 판단 기준을 세 권에 정리해 두었습니다.</p>
+            </div>
+            <div class="grid gap-3 md:gap-4 md:grid-cols-2" data-aos="fade-up" data-aos-delay="100">
+                <div class="rounded-2xl border border-slate-200 bg-slate-50 p-5 md:p-6">
+                    <p class="text-xs font-bold tracking-wider text-slate-400">수업에서만 할 수 있는 것</p>
+                    <p class="mt-2 text-base md:text-lg font-bold text-slate-900 break-keep">문제풀이 피드백</p>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed break-keep">같이 문제를 풀고, 풀이를 그 자리에서 확인해 드리는 건 수업에서만 할 수 있습니다.</p>
+                </div>
+                <div class="rounded-2xl border border-blue-200 bg-blue-50/60 p-5 md:p-6">
+                    <p class="text-xs font-bold tracking-wider text-blue-600">책에 담은 것</p>
+                    <p class="mt-2 text-base md:text-lg font-bold text-slate-900 break-keep">수업에서 쓰는 판단 기준</p>
+                    <p class="mt-2 text-sm text-slate-600 leading-relaxed break-keep">과학고 입시와 수학을 가르치며 쌓은 기준을 그대로 담았습니다. 수업을 온전히 대신하지는 못해도, 방향을 잡는 참고로는 충분합니다.</p>
+                </div>
+            </div>
+            <div class="mt-3 md:mt-4 rounded-2xl border border-slate-200 p-5 md:p-6 flex items-start gap-3" data-aos="fade-up" data-aos-delay="150">
+                <i data-lucide="message-circle" class="w-5 h-5 text-blue-600 shrink-0 mt-0.5"></i>
+                <div>
+                    <p class="text-sm md:text-base font-bold text-slate-900 break-keep">읽다 막히면 DM으로 물어보세요</p>
+                    <p class="mt-1 text-sm text-slate-600 leading-relaxed break-keep">책을 읽다 막히는 부분은 언제든 DM 주세요. 직접 답해 드립니다.</p>
+                    <a href="https://ig.me/m/jhwan_kaist_udy" target="_blank" rel="noopener" class="mt-2 inline-block text-sm font-semibold text-blue-600 hover:text-blue-700">@jhwan_kaist_udy DM 보내기 →</a>
+                </div>
+            </div>
+            <div class="mt-8 text-center" data-aos="fade-up">
+                <a href="#purchase-section" class="inline-flex items-center justify-center rounded-full bg-blue-600 px-6 py-3 text-sm md:text-base font-bold text-white shadow-lg shadow-blue-600/30 hover:bg-blue-700 transition-colors">전자책 3종 보기</a>
             </div>
         </div>
     </section>
